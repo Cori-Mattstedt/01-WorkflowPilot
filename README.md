@@ -1,5 +1,7 @@
 # WorkflowPilot
 
+[![CI](https://github.com/Cori-Mattstedt/01-WorkflowPilot/actions/workflows/ci.yml/badge.svg)](https://github.com/Cori-Mattstedt/01-WorkflowPilot/actions/workflows/ci.yml)
+
 **AI-assisted business request intake, with a person in control.**
 
 WorkflowPilot:
@@ -21,7 +23,10 @@ Every step is written to an audit log.
 
 ## Watch the demonstration
 
-**[▶ Watch the 104-second narrated demonstration (MP4)](docs/media/demo-narrated.mp4)**
+**[▶ Watch the 104-second narrated demonstration](https://cori-mattstedt.github.io/01-WorkflowPilot/)**
+
+This opens the showcase page, which has a video player, selectable captions and chapter links. You
+can also open the [narrated MP4](docs/media/demo-narrated.mp4) directly.
 
 It is one continuous recording of the real application on an isolated local database.
 - The AI extraction is **genuine local inference** (Ollama, `qwen2.5:7b-instruct`), recorded live.
@@ -36,8 +41,6 @@ It is one continuous recording of the real application on an isolated local data
 - the [original silent recording](docs/media/demo.webm);
 - the [narration script and verification](docs/media/NARRATION.md);
 - [how the recording was made](docs/DEMO.md).
-
-**Showcase page:** `https://cori-mattstedt.github.io/01-WorkflowPilot/` (deployment in progress).
 
 ![A completed request: CRM task created from human-approved data, with every workflow step green](docs/media/05-completed.png)
 

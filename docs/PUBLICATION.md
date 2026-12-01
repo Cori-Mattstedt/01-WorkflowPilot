@@ -1,6 +1,6 @@
 # Release, privacy and licensing notes
 
-_Public release prepared 2026-12-01._
+_Public release prepared 2026-12-01. The showcase at https://cori-mattstedt.github.io/01-WorkflowPilot/ was deployed and verified the same day._
 
 ## Release provenance
 
