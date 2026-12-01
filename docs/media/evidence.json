@@ -1,0 +1,325 @@
+{
+  "run_id": "2026-12-01T14-07-48-241Z-565be6d4",
+  "recorded_at": "2026-12-01T14:07:48.243Z",
+  "mode": "paced demonstration",
+  "browser": "Playwright Chromium",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "video_recorded": true,
+  "real_vs_simulated": "Real: local Ollama inference, schema validation, FastAPI, SQLite, React UI, browser interactions. Simulated: the bundled mock CRM/ticketing API (including its controlled outage switch). Data: fictional 19-AI-89 sample requests.",
+  "recording_decorations": "Pointer animation, click markers, element highlights, captions and chapter cards come from Playwright page.screencast; they are not part of the application and are hidden in screenshots.",
+  "steps": [
+    {
+      "name": "fresh isolated inbox",
+      "elapsed_seconds": 9.42,
+      "requests": 18,
+      "all_new": true,
+      "ai_reachable": true,
+      "crm_simulated": true
+    },
+    {
+      "name": "simulated CRM outage enabled through the UI",
+      "elapsed_seconds": 15.01,
+      "outage": true
+    },
+    {
+      "name": "genuine local AI extraction",
+      "elapsed_seconds": 30.06,
+      "engine": "ollama:qwen2.5:7b-instruct",
+      "attempts": 1,
+      "duration_ms": 5025,
+      "raw_output_sha256": "ef7f8e433f4408cc0f6512efe58ea8d5c6006e9e65cc361c5f09c9067014f1b4",
+      "extracted": {
+        "customer_name": "Marcus Oyelaran",
+        "customer_company": "Brightlane Logistics",
+        "customer_email": "m.oyelaran@brightlanelogistics.example",
+        "request_type": "sales_inquiry",
+        "urgency": "high",
+        "summary": "Request for a quote on 25 laptops with a 3-year warranty and docking stations for new hires starting on January 12, 2027.",
+        "key_dates": [
+          {
+            "label": "start date",
+            "date": "2027-01-12",
+            "kind": "deadline",
+            "original_text": "January 12, 2027"
+          },
+          {
+            "label": "budget approval meeting",
+            "date": "2026-12-09",
+            "kind": "deadline",
+            "original_text": "December 9, 2026"
+          }
+        ],
+        "required_actions": [
+          "Provide a quote for 25 laptops with a 3-year warranty and docking stations",
+          "Ensure the quote is ready by December 9, 2026",
+          "Confirm the delivery date for the laptops"
+        ],
+        "missing_details": [
+          "Specific model or brand of laptops",
+          "Budget range for the quote"
+        ],
+        "confidence": 0.85
+      },
+      "suggested_due_date": "2026-12-09"
+    },
+    {
+      "name": "explicit approval during simulated outage",
+      "elapsed_seconds": 73.19,
+      "status": "action_failed",
+      "error": "CRM returned HTTP 503 (error): Mock CRM is in simulated outage mode",
+      "idempotency_key": "wp-REQ-1002-review-1",
+      "preview_equals_submitted_payload": true,
+      "crm_tasks": 0
+    },
+    {
+      "name": "safe retry created exactly one task",
+      "elapsed_seconds": 84.91,
+      "task_id": "TCK-5001",
+      "attempts": 2,
+      "crm_tasks": 1,
+      "priority": "medium",
+      "due_date": "2026-12-09",
+      "corrected_fields": [
+        "urgency",
+        "required_actions"
+      ],
+      "classification_source": "human"
+    },
+    {
+      "name": "audit history verified",
+      "elapsed_seconds": 93.76,
+      "events": [
+        "extraction.started",
+        "extraction.succeeded",
+        "review.approved",
+        "crm.call_failed",
+        "action.retry_requested",
+        "crm.task_created"
+      ],
+      "approval_confirmed": true,
+      "approval_payload_equals_preview": true
+    },
+    {
+      "name": "task visible in simulated CRM",
+      "elapsed_seconds": 98.78,
+      "task_id": "TCK-5001",
+      "fictional_emails_on_screen": 1
+    }
+  ],
+  "screenshots": [
+    "01-inbox.png",
+    "02-ai-extraction.png",
+    "03-approval-preview.png",
+    "04-crm-outage.png",
+    "05-completed.png",
+    "06-audit-approval.png",
+    "07-crm-task.png"
+  ],
+  "cursor_samples": [
+    {
+      "screenshot": "01-inbox.png",
+      "video_seconds": 8.97,
+      "x": 120,
+      "y": 720
+    },
+    {
+      "screenshot": "02-ai-extraction.png",
+      "video_seconds": 35.68,
+      "x": 1140,
+      "y": 476
+    },
+    {
+      "screenshot": "03-approval-preview.png",
+      "video_seconds": 67.13,
+      "x": 722,
+      "y": 576
+    },
+    {
+      "screenshot": "04-crm-outage.png",
+      "video_seconds": 72.74,
+      "x": 951,
+      "y": 476
+    },
+    {
+      "screenshot": "05-completed.png",
+      "video_seconds": 84.47,
+      "x": 950,
+      "y": 185
+    },
+    {
+      "screenshot": "06-audit-approval.png",
+      "video_seconds": 93.28,
+      "x": 760,
+      "y": 484
+    },
+    {
+      "screenshot": "07-crm-task.png",
+      "video_seconds": 98.32,
+      "x": 425,
+      "y": 410
+    }
+  ],
+  "click_samples": [
+    {
+      "label": "nav Mock CRM",
+      "video_seconds_before_click": 9.46,
+      "x": 120,
+      "y": 186
+    },
+    {
+      "label": "enable outage",
+      "video_seconds_before_click": 12.76,
+      "x": 960,
+      "y": 185
+    },
+    {
+      "label": "nav Inbox",
+      "video_seconds_before_click": 17.04,
+      "x": 120,
+      "y": 104
+    },
+    {
+      "label": "open REQ-1002",
+      "video_seconds_before_click": 18.02,
+      "x": 430,
+      "y": 518
+    },
+    {
+      "label": "Run AI extraction",
+      "video_seconds_before_click": 24.05,
+      "x": 1163,
+      "y": 607
+    },
+    {
+      "label": "focus required actions",
+      "video_seconds_before_click": 52.12,
+      "x": 805,
+      "y": 476
+    },
+    {
+      "label": "Approve",
+      "video_seconds_before_click": 60.72,
+      "x": 1142,
+      "y": 556
+    },
+    {
+      "label": "Confirm & create task",
+      "video_seconds_before_click": 68.55,
+      "x": 814,
+      "y": 718
+    },
+    {
+      "label": "nav Mock CRM",
+      "video_seconds_before_click": 73.21,
+      "x": 120,
+      "y": 186
+    },
+    {
+      "label": "disable outage",
+      "video_seconds_before_click": 74.16,
+      "x": 960,
+      "y": 185
+    },
+    {
+      "label": "nav Inbox",
+      "video_seconds_before_click": 76.34,
+      "x": 120,
+      "y": 104
+    },
+    {
+      "label": "Retry CRM action",
+      "video_seconds_before_click": 77.31,
+      "x": 1163,
+      "y": 476
+    },
+    {
+      "label": "nav Audit log",
+      "video_seconds_before_click": 84.94,
+      "x": 120,
+      "y": 145
+    },
+    {
+      "label": "audit filter",
+      "video_seconds_before_click": 85.9,
+      "x": 1096,
+      "y": 169
+    },
+    {
+      "label": "expand review.approved",
+      "video_seconds_before_click": 88.31,
+      "x": 613,
+      "y": 430
+    },
+    {
+      "label": "nav Mock CRM",
+      "video_seconds_before_click": 93.79,
+      "x": 120,
+      "y": 186
+    }
+  ],
+  "privacy_checks": [
+    {
+      "screen": "01-inbox",
+      "fictional_emails_visible": 1,
+      "personal_identifiers_found": 0
+    },
+    {
+      "screen": "02-ai-extraction",
+      "fictional_emails_visible": 2,
+      "personal_identifiers_found": 0
+    },
+    {
+      "screen": "03-approval-preview",
+      "fictional_emails_visible": 3,
+      "personal_identifiers_found": 0
+    },
+    {
+      "screen": "04-crm-outage",
+      "fictional_emails_visible": 2,
+      "personal_identifiers_found": 0
+    },
+    {
+      "screen": "05-completed",
+      "fictional_emails_visible": 2,
+      "personal_identifiers_found": 0
+    },
+    {
+      "screen": "06-audit-approval",
+      "fictional_emails_visible": 1,
+      "personal_identifiers_found": 0
+    },
+    {
+      "screen": "07-crm-task",
+      "fictional_emails_visible": 1,
+      "personal_identifiers_found": 0
+    }
+  ],
+  "model": "qwen2.5:7b-instruct",
+  "ollama": {
+    "base_url": "http://localhost:11434",
+    "model": "qwen2.5:7b-instruct",
+    "installed": true,
+    "loaded_before_recording": true
+  },
+  "source_commit": "c40e4b02182b06ce2726d7e2298c782b421e0cf2",
+  "source_tree_clean": false,
+  "source_fingerprint_sha256": "cd4ef45b551ff25bed919f9584c5dba5aa7b868007c7f7b3ba27114dc91a5685",
+  "extraction_raw_output": "{\n  \"customer_name\": \"Marcus Oyelaran\",\n  \"customer_company\": \"Brightlane Logistics\",\n  \"customer_email\": \"m.oyelaran@brightlanelogistics.example\",\n  \"request_type\": \"sales_inquiry\",\n  \"urgency\": \"high\",\n  \"summary\": \"Request for a quote on 25 laptops with a 3-year warranty and docking stations for new hires starting on January 12, 2027.\",\n  \"key_dates\": [\n    {\n      \"label\": \"start date\",\n      \"date\": \"2027-01-12\",\n      \"kind\": \"deadline\",\n      \"original_text\": \"January 12, 2027\"\n    },\n    {\n      \"label\": \"budget approval meeting\",\n      \"date\": \"2026-12-09\",\n      \"kind\": \"deadline\",\n      \"original_text\": \"December 9, 2026\"\n    }\n  ],\n  \"required_actions\": [\n    \"Provide a quote for 25 laptops with a 3-year warranty and docking stations\",\n    \"Ensure the quote is ready by December 9, 2026\",\n    \"Confirm the delivery date for the laptops\"\n  ],\n  \"missing_details\": [\n    \"Specific model or brand of laptops\",\n    \"Budget range for the quote\"\n  ],\n  \"confidence\": 0.85\n}",
+  "duration_seconds": 102.78,
+  "browser_exceptions": [],
+  "browser_console_errors": [],
+  "owner_database": {
+    "path": "backend/data/workflowpilot.db",
+    "sha256_before": "a6def0cb93c160994d48d5e9b165e993c6a01b804c1ef5adce32d78d2c95c20c",
+    "sha256_after": "a6def0cb93c160994d48d5e9b165e993c6a01b804c1ef5adce32d78d2c95c20c",
+    "unchanged": true
+  },
+  "demo_database": "artifacts/demo/2026-12-01T14-07-48-241Z-565be6d4/workflowpilot-demo.db",
+  "raw_video_bytes": 21038747,
+  "video_bytes": 4527021,
+  "video_encoding": "VP9 CRF 33 re-encode of one continuous recording; no cuts, speed changes or edits of application state",
+  "passed": true
+}

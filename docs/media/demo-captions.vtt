@@ -1,0 +1,105 @@
+WEBVTT
+
+00:00:00.170 --> 00:00:03.130
+WorkflowPilot: AI-assisted request intake,
+
+00:00:03.130 --> 00:00:05.020
+with a human approval gate.
+
+00:00:05.020 --> 00:00:07.920
+Eighteen fictional requests, a local AI,
+
+00:00:07.920 --> 00:00:09.920
+and a simulated CRM.
+
+00:00:09.920 --> 00:00:13.260
+To show failure handling,
+I put the simulated CRM
+
+00:00:13.260 --> 00:00:16.930
+into an outage, so it answers HTTP 503.
+
+00:00:18.220 --> 00:00:21.900
+Here's a customer asking
+for a quote on 25 laptops.
+
+00:00:21.900 --> 00:00:24.320
+The message mentions two different dates.
+
+00:00:24.320 --> 00:00:29.120
+This is genuine local inference:
+Qwen 2.5, running on Ollama.
+
+00:00:29.120 --> 00:00:30.570
+Nothing is pre-recorded.
+
+00:00:31.220 --> 00:00:33.380
+The result passed schema validation,
+
+00:00:33.380 --> 00:00:34.950
+but it's only a suggestion.
+
+00:00:37.120 --> 00:00:39.800
+Each date is classified,
+and only a deadline
+
+00:00:39.800 --> 00:00:42.220
+can pre-fill the task due date.
+
+00:00:42.220 --> 00:00:45.520
+The model also lists what
+the customer hasn't told us.
+
+00:00:45.520 --> 00:00:47.620
+A reviewer corrects the AI:
+
+00:00:47.620 --> 00:00:51.570
+the deadline is more than three days away,
+so urgency becomes Medium.
+
+00:00:52.520 --> 00:00:54.760
+They also add a follow-up action.
+
+00:00:54.760 --> 00:00:57.050
+Every correction is marked and audited.
+
+00:01:01.420 --> 00:01:05.200
+Approving first shows the exact
+payload the server will send.
+
+00:01:05.200 --> 00:01:07.320
+Nothing is sent until I confirm.
+
+00:01:07.320 --> 00:01:10.120
+I confirm while the CRM is still down.
+
+00:01:10.120 --> 00:01:12.870
+The approval is saved,
+and nothing was created.
+
+00:01:13.720 --> 00:01:16.350
+Now I restore the CRM, and retry.
+
+00:01:17.520 --> 00:01:20.700
+The retry reuses the same idempotency key,
+
+00:01:20.700 --> 00:01:24.810
+so exactly one task is created,
+with the human-approved values.
+
+00:01:25.520 --> 00:01:27.600
+Every step is in the audit log,
+
+00:01:27.600 --> 00:01:31.510
+including the explicit confirmation
+and the exact approved payload.
+
+00:01:34.320 --> 00:01:37.990
+The task carries the reviewer's priority,
+due date and checklist.
+
+00:01:38.870 --> 00:01:41.550
+Real local AI and human approval.
+
+00:01:41.550 --> 00:01:43.800
+Only the CRM is simulated.

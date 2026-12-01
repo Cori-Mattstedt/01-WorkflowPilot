@@ -1,0 +1,183 @@
+{
+  "source_video": "docs/media/demo.webm",
+  "source_sha256": "0d76709215e6e176e71ce3f79e3136b97c535a280913fb55ad9a04ab2174ec79",
+  "duration_seconds": 103.8,
+  "note": "Each segment's speech starts at 'start' (video seconds) and must end before 'window_end', the moment the on-screen action it describes is over. Caption lines are the canonical spoken text; voice.json substitutions only change pronunciation.",
+  "segments": [
+    {
+      "id": "01-title",
+      "start": 0.25,
+      "window_end": 5.1,
+      "scene": "Title card, inbox loads",
+      "captions": [
+        "WorkflowPilot: AI-assisted request intake,",
+        "with a human approval gate."
+      ]
+    },
+    {
+      "id": "02-inbox",
+      "start": 5.1,
+      "window_end": 9.6,
+      "scene": "Inbox, demo banner, Local AI REAL / Mock CRM SIM",
+      "captions": [
+        "Eighteen fictional requests, a local AI,",
+        "and a simulated CRM."
+      ]
+    },
+    {
+      "id": "03-outage",
+      "start": 10.0,
+      "window_end": 17.0,
+      "scene": "Mock CRM, outage switch ticked at 12.8 s",
+      "captions": [
+        "To show failure handling, I put the simulated CRM",
+        "into an outage, so it answers HTTP 503."
+      ]
+    },
+    {
+      "id": "04-request",
+      "start": 18.3,
+      "window_end": 24.0,
+      "scene": "REQ-1002 opened at 18.0 s",
+      "captions": [
+        "Here's a customer asking for a quote on 25 laptops.",
+        "The message mentions two different dates."
+      ]
+    },
+    {
+      "id": "05-inference",
+      "start": 24.4,
+      "window_end": 30.5,
+      "scene": "Amber frame: waiting for local Ollama (24.1-30.5 s)",
+      "captions": [
+        "This is genuine local inference: Qwen 2.5, running on Ollama.",
+        "Nothing is pre-recorded."
+      ]
+    },
+    {
+      "id": "06a-suggestion",
+      "start": 31.3,
+      "window_end": 36.8,
+      "scene": "AI suggestion header, confidence meter",
+      "captions": [
+        "The result passed schema validation,",
+        "but it's only a suggestion."
+      ]
+    },
+    {
+      "id": "06b-dates",
+      "start": 37.2,
+      "window_end": 42.0,
+      "scene": "Key dates with kinds, task due date",
+      "captions": [
+        "Each date is classified, and only a deadline",
+        "can pre-fill the task due date."
+      ]
+    },
+    {
+      "id": "06c-missing",
+      "start": 42.3,
+      "window_end": 46.0,
+      "scene": "Missing details",
+      "captions": [
+        "The model also lists what the customer hasn't told us."
+      ]
+    },
+    {
+      "id": "07a-urgency",
+      "start": 45.6,
+      "window_end": 52.0,
+      "scene": "Urgency changed High -> Medium (EDITED at ~50 s)",
+      "captions": [
+        "A reviewer corrects the AI:",
+        "the deadline is more than three days away, so urgency becomes Medium."
+      ]
+    },
+    {
+      "id": "07b-action",
+      "start": 52.6,
+      "window_end": 60.6,
+      "scene": "Follow-up action typed, 'You changed' summary",
+      "captions": [
+        "They also add a follow-up action.",
+        "Every correction is marked and audited."
+      ]
+    },
+    {
+      "id": "08-preview",
+      "start": 61.5,
+      "window_end": 68.5,
+      "scene": "Server-built preview dialog",
+      "captions": [
+        "Approving first shows the exact payload the server will send.",
+        "Nothing is sent until I confirm."
+      ]
+    },
+    {
+      "id": "09a-confirm",
+      "start": 67.4,
+      "window_end": 69.9,
+      "scene": "Confirm clicked at 68.6 s while the simulated outage is on",
+      "captions": [
+        "I confirm while the CRM is still down."
+      ]
+    },
+    {
+      "id": "09b-failure",
+      "start": 70.2,
+      "window_end": 73.2,
+      "scene": "CRM action failed, HTTP 503 (visible 70.0 s)",
+      "captions": [
+        "The approval is saved, and nothing was created."
+      ]
+    },
+    {
+      "id": "10a-restore",
+      "start": 73.8,
+      "window_end": 76.3,
+      "scene": "Outage switched off",
+      "captions": [
+        "Now I restore the CRM, and retry."
+      ]
+    },
+    {
+      "id": "10b-retry",
+      "start": 77.6,
+      "window_end": 84.9,
+      "scene": "Retry -> TCK-5001 created, header Human-approved",
+      "captions": [
+        "The retry reuses the same idempotency key,",
+        "so exactly one task is created, with the human-approved values."
+      ]
+    },
+    {
+      "id": "11-audit",
+      "start": 85.6,
+      "window_end": 93.7,
+      "scene": "Audit log filtered, review.approved expanded",
+      "captions": [
+        "Every step is in the audit log,",
+        "including the explicit confirmation and the exact approved payload."
+      ]
+    },
+    {
+      "id": "12-task",
+      "start": 94.4,
+      "window_end": 99.4,
+      "scene": "Task TCK-5001 in the mock CRM",
+      "captions": [
+        "The task carries the reviewer's priority, due date and checklist."
+      ]
+    },
+    {
+      "id": "13-close",
+      "start": 98.95,
+      "window_end": 103.4,
+      "scene": "Closing card: Verified end to end",
+      "captions": [
+        "Real local AI and human approval.",
+        "Only the CRM is simulated."
+      ]
+    }
+  ]
+}

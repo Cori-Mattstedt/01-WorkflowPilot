@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WorkflowPilot — browser demonstration</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 32px;
+        background: #0c1626;
+        color: #e6edf6;
+        font: 16px/1.6 "Segoe UI", system-ui, sans-serif;
+      }
+      main {
+        max-width: 1280px;
+        margin: auto;
+      }
+      h1 {
+        font-size: 28px;
+        margin: 0 0 6px;
+      }
+      h1 span {
+        color: #34d1bf;
+      }
+      p {
+        color: #b9c5d6;
+        max-width: 980px;
+      }
+      video {
+        display: block;
+        width: 100%;
+        background: #050b14;
+        border: 1px solid #2a4366;
+        border-radius: 12px;
+        margin: 22px 0;
+      }
+      .legend span {
+        display: inline-block;
+        font: 700 11px/1 "Segoe UI", system-ui, sans-serif;
+        letter-spacing: 0.08em;
+        color: #fff;
+        padding: 6px 8px;
+        border-radius: 6px;
+        margin-right: 6px;
+      }
+      a {
+        color: #7fe3d6;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>WorkflowPilot <span>· browser demonstration</span></h1>
+      <p>
+        One continuous recording of the real application on an isolated local database. The AI extraction is
+        genuine local inference by Ollama (<code>qwen2.5:7b-instruct</code>) during the recording — not replayed or
+        pre-recorded. The CRM/ticketing system is a simulation bundled with the project, and every company, person and
+        request is fictional.
+      </p>
+      <p class="legend">
+        Recording captions (not part of the app):
+        <span style="background: #2f5fd0">USER ACTION</span><span style="background: #c27a00">LIVE AI INFERENCE</span
+        ><span style="background: #b4471f">SIMULATED CRM</span><span style="background: #1d8a4c">VERIFIED RESULT</span>
+        · the magenta ring marks each click.
+      </p>
+      <video controls preload="metadata" poster="05-completed.png">
+        <source src="demo-narrated.mp4" type="video/mp4" />
+        <source src="demo.webm" type="video/webm" />
+        <track kind="captions" src="demo-captions.vtt" srclang="en" label="English" />
+        Your browser cannot play this video. <a href="demo-narrated.mp4">Download the MP4</a>.
+      </video>
+      <p>
+        Narrated with a <strong>synthetic voice</strong> (local Kokoro TTS); captions are available from the player
+        menu. <a href="demo-narrated-subtitled.mp4">Version with burned-in captions</a> ·
+        <a href="demo.webm">original silent recording</a> · <a href="NARRATION.md">Narration script</a> ·
+        <a href="STORYBOARD.md">Storyboard</a> · <a href="evidence.json">Run evidence</a> ·
+        <a href="media-check.json">Video verification</a>
+      </p>
+    </main>
+  </body>
+</html>

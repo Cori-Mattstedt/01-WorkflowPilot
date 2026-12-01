@@ -1,0 +1,50 @@
+# Automated checks for every push and pull request: backend pytest, frontend vitest,
+# TypeScript type-check and production build. Tests use a fake LLM, so no Ollama is needed.
+# The recorded browser demonstration needs a local Ollama model and is run locally instead.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    name: Backend tests (pytest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - name: Install dependencies
+        run: python -m pip install -r backend/requirements.txt
+      - name: Run pytest
+        working-directory: backend
+        run: python -m pytest -q
+
+  frontend:
+    name: Frontend tests, type-check and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install dependencies
+        working-directory: frontend
+        run: npm ci --no-fund --no-audit
+      - name: Run vitest
+        working-directory: frontend
+        run: npm test
+      - name: Type-check and build
+        working-directory: frontend
+        run: npm run build

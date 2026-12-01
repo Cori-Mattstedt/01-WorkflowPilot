@@ -1,0 +1,206 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-01T14:26:42.183Z",
+  "file": "demo.webm",
+  "duration_seconds": 103.8,
+  "width": 1280,
+  "height": 800,
+  "seek_and_playback_verified": true,
+  "pointer_visible_in_video": {
+    "samples": 7,
+    "visible": 7,
+    "details": [
+      {
+        "screenshot": "01-inbox.png",
+        "x": 120,
+        "y": 720,
+        "video_seconds": 8.97,
+        "pointer_diff": 0.115,
+        "control_diff": 0
+      },
+      {
+        "screenshot": "02-ai-extraction.png",
+        "x": 1140,
+        "y": 476,
+        "video_seconds": 35.68,
+        "pointer_diff": 0.17,
+        "control_diff": 0
+      },
+      {
+        "screenshot": "03-approval-preview.png",
+        "x": 722,
+        "y": 576,
+        "video_seconds": 67.13,
+        "pointer_diff": 0.175,
+        "control_diff": 0.008
+      },
+      {
+        "screenshot": "04-crm-outage.png",
+        "x": 951,
+        "y": 476,
+        "video_seconds": 72.74,
+        "pointer_diff": 0.17,
+        "control_diff": 0
+      },
+      {
+        "screenshot": "05-completed.png",
+        "x": 950,
+        "y": 185,
+        "video_seconds": 84.47,
+        "pointer_diff": 0.16,
+        "control_diff": 0
+      },
+      {
+        "screenshot": "06-audit-approval.png",
+        "x": 760,
+        "y": 484,
+        "video_seconds": 93.28,
+        "pointer_diff": 0.095,
+        "control_diff": 0
+      },
+      {
+        "screenshot": "07-crm-task.png",
+        "x": 425,
+        "y": 410,
+        "video_seconds": 98.32,
+        "pointer_diff": 0.17,
+        "control_diff": 0
+      }
+    ]
+  },
+  "click_markers_visible_in_video": {
+    "samples": 16,
+    "visible": 16,
+    "details": [
+      {
+        "label": "nav Mock CRM",
+        "x": 120,
+        "y": 186,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 796,
+        "seen_at_seconds": 9.56
+      },
+      {
+        "label": "enable outage",
+        "x": 960,
+        "y": 185,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 751,
+        "seen_at_seconds": 12.86
+      },
+      {
+        "label": "nav Inbox",
+        "x": 120,
+        "y": 104,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 823,
+        "seen_at_seconds": 17.14
+      },
+      {
+        "label": "open REQ-1002",
+        "x": 430,
+        "y": 518,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 531,
+        "seen_at_seconds": 18.12
+      },
+      {
+        "label": "Run AI extraction",
+        "x": 1163,
+        "y": 607,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 909,
+        "seen_at_seconds": 24.15
+      },
+      {
+        "label": "focus required actions",
+        "x": 805,
+        "y": 476,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 495,
+        "seen_at_seconds": 52.22
+      },
+      {
+        "label": "Approve",
+        "x": 1142,
+        "y": 556,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 901,
+        "seen_at_seconds": 60.82
+      },
+      {
+        "label": "Confirm & create task",
+        "x": 814,
+        "y": 718,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 894,
+        "seen_at_seconds": 68.65
+      },
+      {
+        "label": "nav Mock CRM",
+        "x": 120,
+        "y": 186,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 789,
+        "seen_at_seconds": 73.31
+      },
+      {
+        "label": "disable outage",
+        "x": 960,
+        "y": 185,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 762,
+        "seen_at_seconds": 74.26
+      },
+      {
+        "label": "nav Inbox",
+        "x": 120,
+        "y": 104,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 796,
+        "seen_at_seconds": 76.44
+      },
+      {
+        "label": "Retry CRM action",
+        "x": 1163,
+        "y": 476,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 969,
+        "seen_at_seconds": 77.41
+      },
+      {
+        "label": "nav Audit log",
+        "x": 120,
+        "y": 145,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 778,
+        "seen_at_seconds": 85.04
+      },
+      {
+        "label": "audit filter",
+        "x": 1096,
+        "y": 169,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 1031,
+        "seen_at_seconds": 86
+      },
+      {
+        "label": "expand review.approved",
+        "x": 613,
+        "y": 430,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 959,
+        "seen_at_seconds": 88.41
+      },
+      {
+        "label": "nav Mock CRM",
+        "x": 120,
+        "y": 186,
+        "marker_pixels_before": 0,
+        "marker_pixels_after": 775,
+        "seen_at_seconds": 93.89
+      }
+    ]
+  },
+  "method": "Chromium decodes demo.webm; frames are compared with the clean screenshots (pointer) and scanned for the magenta click marker (clicks). Thresholds: pointer region ≥6% strongly different pixels with control region ≤3%; ≥40 marker pixels after each click and >3× the count just before it."
+}

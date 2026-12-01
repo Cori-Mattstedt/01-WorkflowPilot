@@ -1,0 +1,48 @@
+{
+  "description": "Portfolio narrator shared with LaunchPad. Identical engine, model files, voice, speed and padding to LaunchPad's narrated demo (verified by bit-identical re-synthesis of LaunchPad clips; see tools/narration/README.md).",
+  "engine": "kokoro-onnx",
+  "engine_version": "0.4.7",
+  "model": {
+    "name": "Kokoro-82M v1.0 (full-precision ONNX export)",
+    "file": "kokoro-v1.0.onnx",
+    "bytes": 325532387,
+    "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "source": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0",
+    "license": "Apache-2.0 (Kokoro-82M weights by hexgrad, https://huggingface.co/hexgrad/Kokoro-82M)"
+  },
+  "voices": {
+    "file": "voices-v1.0.bin",
+    "bytes": 28214398,
+    "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+    "source": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0",
+    "license": "Apache-2.0 (Kokoro-82M voice packs)"
+  },
+  "voice": "af_heart",
+  "language": "en-us",
+  "speed": 1.08,
+  "sample_rate": 24000,
+  "onnx_threads": {"intra_op": 4, "inter_op": 1},
+  "padding_seconds": {"before": 0.06, "after": 0.12},
+  "phonemize_first": true,
+  "text_substitutions": {
+    "HTTP 503": "H T T P five oh three",
+    "Qwen 2.5": "Kwen two point five"
+  },
+  "phoneme_overrides": {
+    "idempotency": "ˌaɪdəmˈpoʊtənsi",
+    "Ollama": "oʊlˈɑːmə"
+  },
+  "loudness": {"integrated_lufs": -16.0, "true_peak_dbtp": -1.5, "lra": 7},
+  "export": {
+    "audio": "AAC-LC, mono, 48 kHz, 160 kb/s",
+    "video": "H.264 High, level 4.1, yuv420p, CRF 17, preset slow, original 25 fps, fast-start",
+    "caption_band_px": 128,
+    "caption_font": "Arial 32",
+    "caption_band_color": "#0c1626",
+    "caption_text_color": "#f1f6f4"
+  },
+  "whisper_for_timing_and_checks": {
+    "model": "faster-whisper small.en (Systran/faster-whisper-small.en), CPU int8, local files only",
+    "license": "MIT (OpenAI Whisper weights; CTranslate2 conversion by Systran)"
+  }
+}

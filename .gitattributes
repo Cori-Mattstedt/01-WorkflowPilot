@@ -1,0 +1,8 @@
+# Media and captions are checksum-verified (docs/media/narration-evidence.json, scripts/showcase.py);
+# keep identical bytes in every checkout regardless of core.autocrlf.
+docs/media/*.srt -text
+docs/media/*.vtt -text
+docs/media/*.json -text
+*.mp4 binary
+*.webm binary
+*.png binary

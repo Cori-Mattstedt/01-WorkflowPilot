@@ -1,0 +1,54 @@
+# Publishes ONLY the static showcase (docs/index.html, stylesheet, narrated video, captions,
+# screenshots) to GitHub Pages. It never builds, starts or exposes the application, its API,
+# Ollama or the database. It runs only when started by hand with the approval box ticked, on
+# the default branch, in a public repository. Nothing here runs on push.
+name: Publish portfolio showcase (manual approval)
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_publication:
+        description: "I approve publishing the reviewed static showcase from main"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: inputs.confirm_publication && github.ref == 'refs/heads/main' && !github.event.repository.private
+    permissions:
+      contents: read
+      pages: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Stage reviewed static files (verifies narrated media against its evidence)
+        run: python scripts/showcase.py build --output artifacts/pages-site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: artifacts/pages-site
+
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish reviewed showcase
+        id: deployment
+        uses: actions/deploy-pages@v4

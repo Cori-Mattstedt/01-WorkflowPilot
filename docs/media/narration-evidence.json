@@ -1,0 +1,335 @@
+{
+ "source_video": "docs/media/demo.webm",
+ "source_sha256": "0d76709215e6e176e71ce3f79e3136b97c535a280913fb55ad9a04ab2174ec79",
+ "source_unchanged": true,
+ "application_rerecorded": false,
+ "narrator": {
+  "engine": "kokoro-onnx 0.4.7",
+  "model": "Kokoro-82M v1.0 (full-precision ONNX export)",
+  "model_sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "voice": "af_heart",
+  "language": "en-us",
+  "speed": 1.08,
+  "synthetic": true,
+  "local_inference": true,
+  "shared_with": "LaunchPad portfolio video (same engine, files, voice and speed)"
+ },
+ "voice_consistency": {
+  "voice": "af_heart",
+  "speed": 1.08,
+  "model_sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "reference_clip": {
+   "text": "Both products are fictional.",
+   "same_length": true,
+   "same_rate": true,
+   "correlation": 1.0,
+   "max_abs_difference": 1.1895463103428483e-07
+  },
+  "this_video": {
+   "median_f0_hz": 197.5,
+   "p10_f0_hz": 166.7,
+   "p90_f0_hz": 255.6,
+   "voiced_frames": 4267,
+   "words_per_minute_while_speaking": 167.9
+  },
+  "reference_video": {
+   "median_f0_hz": 195.1,
+   "p10_f0_hz": 166.7,
+   "p90_f0_hz": 254.0,
+   "voiced_frames": 4098
+  },
+  "median_f0_difference_hz": 2.4
+ },
+ "spoken_words": 226,
+ "lines": 18,
+ "caption_cues": 31,
+ "exports": {
+  "demo-narrated.mp4": {
+   "bytes": 9655832,
+   "sha256": "6be0f4aa01417b5f64cdb90eba8baeb549ec46a4b573f8c7c7144d92f2171505",
+   "duration": 103.8,
+   "video": "h264 High 1280x800 yuv420p 25.0fps",
+   "frames": 2595,
+   "audio": "aac LC 48000Hz mono",
+   "subtitle_streams": 1,
+   "metadata": {
+    "major_brand": "isom",
+    "minor_version": "512",
+    "compatible_brands": "isomiso2avc1mp41",
+    "title": "WorkflowPilot - AI-assisted request intake with human approval (demonstration)",
+    "encoder": "Lavf63.1.102",
+    "comment": "Continuous recording of the WorkflowPilot demo: real local Ollama inference, simulated CRM, fictional data. Narration: synthetic voice (Kokoro-82M, af_heart)."
+   },
+   "faststart": true,
+   "complete_decode_errors": ""
+  },
+  "demo-narrated-subtitled.mp4": {
+   "bytes": 9995232,
+   "sha256": "6be22a6e5f5b207c0a669c3b4bbe2aca3fefde62dfea929227abbdccdc8c7f86",
+   "duration": 103.8,
+   "video": "h264 High 1280x928 yuv420p 25.0fps",
+   "frames": 2595,
+   "audio": "aac LC 48000Hz mono",
+   "subtitle_streams": 0,
+   "metadata": {
+    "major_brand": "isom",
+    "minor_version": "512",
+    "compatible_brands": "isomiso2avc1mp41",
+    "title": "WorkflowPilot - AI-assisted request intake with human approval (demonstration)",
+    "encoder": "Lavf63.1.102",
+    "comment": "Continuous recording of the WorkflowPilot demo: real local Ollama inference, simulated CRM, fictional data. Narration: synthetic voice (Kokoro-82M, af_heart)."
+   },
+   "faststart": true,
+   "complete_decode_errors": ""
+  }
+ },
+ "loudness": {
+  "input_i": "-16.05",
+  "input_tp": "-1.44",
+  "input_lra": "3.40",
+  "input_thresh": "-26.57",
+  "output_i": "-15.97",
+  "output_tp": "-1.50",
+  "output_lra": "3.20",
+  "output_thresh": "-26.46",
+  "normalization_type": "dynamic",
+  "target_offset": "-0.03"
+ },
+ "checks": {
+  "original demo.webm unchanged": {
+   "passed": true,
+   "detail": "0d76709215e6e176"
+  },
+  "demo-narrated.mp4: format, duration, full decode": {
+   "passed": true,
+   "detail": {
+    "bytes": 9655832,
+    "sha256": "6be0f4aa01417b5f64cdb90eba8baeb549ec46a4b573f8c7c7144d92f2171505",
+    "duration": 103.8,
+    "video": "h264 High 1280x800 yuv420p 25.0fps",
+    "frames": 2595,
+    "audio": "aac LC 48000Hz mono",
+    "subtitle_streams": 1,
+    "metadata": {
+     "major_brand": "isom",
+     "minor_version": "512",
+     "compatible_brands": "isomiso2avc1mp41",
+     "title": "WorkflowPilot - AI-assisted request intake with human approval (demonstration)",
+     "encoder": "Lavf63.1.102",
+     "comment": "Continuous recording of the WorkflowPilot demo: real local Ollama inference, simulated CRM, fictional data. Narration: synthetic voice (Kokoro-82M, af_heart)."
+    },
+    "faststart": true,
+    "complete_decode_errors": ""
+   }
+  },
+  "demo-narrated-subtitled.mp4: format, duration, full decode": {
+   "passed": true,
+   "detail": {
+    "bytes": 9995232,
+    "sha256": "6be22a6e5f5b207c0a669c3b4bbe2aca3fefde62dfea929227abbdccdc8c7f86",
+    "duration": 103.8,
+    "video": "h264 High 1280x928 yuv420p 25.0fps",
+    "frames": 2595,
+    "audio": "aac LC 48000Hz mono",
+    "subtitle_streams": 0,
+    "metadata": {
+     "major_brand": "isom",
+     "minor_version": "512",
+     "compatible_brands": "isomiso2avc1mp41",
+     "title": "WorkflowPilot - AI-assisted request intake with human approval (demonstration)",
+     "encoder": "Lavf63.1.102",
+     "comment": "Continuous recording of the WorkflowPilot demo: real local Ollama inference, simulated CRM, fictional data. Narration: synthetic voice (Kokoro-82M, af_heart)."
+    },
+    "faststart": true,
+    "complete_decode_errors": ""
+   }
+  },
+  "demo-narrated.mp4 carries an optional English caption track": {
+   "passed": true,
+   "detail": "mov_text, off by default"
+  },
+  "demo-narrated.mp4: footage fidelity (SSIM vs demo.webm)": {
+   "passed": true,
+   "detail": {
+    "ssim": 0.998428
+   }
+  },
+  "demo-narrated-subtitled.mp4: footage fidelity (SSIM vs demo.webm)": {
+   "passed": true,
+   "detail": {
+    "ssim": 0.998455
+   }
+  },
+  "demo-narrated.mp4: click markers visible": {
+   "passed": true,
+   "detail": {
+    "visible": "16/16",
+    "min_marker_pixels": 494
+   }
+  },
+  "demo-narrated.mp4: animated pointer preserved": {
+   "passed": true,
+   "detail": {
+    "samples": 7,
+    "max_mean_abs_diff_vs_original": 1.61
+   }
+  },
+  "demo-narrated-subtitled.mp4: click markers visible": {
+   "passed": true,
+   "detail": {
+    "visible": "16/16",
+    "min_marker_pixels": 492
+   }
+  },
+  "demo-narrated-subtitled.mp4: animated pointer preserved": {
+   "passed": true,
+   "detail": {
+    "samples": 7,
+    "max_mean_abs_diff_vs_original": 1.59
+   }
+  },
+  "loudness about -16 LUFS, true peak below -1 dBTP": {
+   "passed": true,
+   "detail": {
+    "integrated_lufs": "-16.05",
+    "true_peak_dbtp": "-1.44",
+    "lra": "3.40"
+   }
+  },
+  "identical narration in both MP4s": {
+   "passed": true,
+   "detail": "decoded samples equal"
+  },
+  "no clipping": {
+   "passed": true,
+   "detail": {
+    "clipped_samples": 0,
+    "sample_peak_dbfs": -1.46
+   }
+  },
+  "every line audible, silence between lines": {
+   "passed": true,
+   "detail": {
+    "line_rms_dbfs": [
+     -16.0,
+     -16.0,
+     -16.0,
+     -16.1,
+     -15.8,
+     -15.4,
+     -15.8,
+     -15.8,
+     -15.9,
+     -16.3,
+     -15.9,
+     -16.1,
+     -15.7,
+     -16.1,
+     -15.9,
+     -15.7,
+     -15.8,
+     -15.8
+    ],
+    "between_lines_rms_dbfs": -240.0
+   }
+  },
+  "each line inside the window of its on-screen action": {
+   "passed": true,
+   "detail": [
+    "01-title: 0.25-4.65s in [0.25, 5.10], next gap 0.45s",
+    "02-inbox: 5.10-9.38s in [5.10, 9.60], next gap 0.62s",
+    "03-outage: 10.00-16.58s in [10.00, 17.00], next gap 1.72s",
+    "04-request: 18.30-23.72s in [18.30, 24.00], next gap 0.68s",
+    "05-inference: 24.40-30.22s in [24.40, 30.50], next gap 1.08s",
+    "06a-suggestion: 31.30-34.60s in [31.30, 36.80], next gap 2.60s",
+    "06b-dates: 37.20-41.48s in [37.20, 42.00], next gap 0.82s",
+    "06c-missing: 42.30-45.20s in [42.30, 46.00], next gap 0.40s",
+    "07a-urgency: 45.60-51.22s in [45.60, 52.00], next gap 1.38s",
+    "07b-action: 52.60-56.70s in [52.60, 60.60], next gap 4.80s",
+    "08-preview: 61.50-66.92s in [61.50, 68.50], next gap 0.48s",
+    "09a-confirm: 67.40-69.68s in [67.40, 69.90], next gap 0.52s",
+    "09b-failure: 70.20-72.52s in [70.20, 73.20], next gap 1.28s",
+    "10a-restore: 73.80-76.00s in [73.80, 76.30], next gap 1.60s",
+    "10b-retry: 77.60-84.46s in [77.60, 84.90], next gap 1.14s",
+    "11-audit: 85.60-91.16s in [85.60, 93.70], next gap 3.24s",
+    "12-task: 94.40-97.64s in [94.40, 99.40], next gap 1.31s",
+    "13-close: 98.95-103.33s in [98.95, 103.40], next gap 0.47s"
+   ]
+  },
+  "spoken key words land on their on-screen events": {
+   "passed": true,
+   "detail": [
+    "'outage' after the outage switch: word 13.60s, event 12.76s (+0.84s)",
+    "'customer' after REQ-1002 opens: word 18.74s, event 18.02s (+0.72s)",
+    "'inference' during the AI wait: word 25.56s, event 24.05s (+1.51s)",
+    "'result' after the AI result appears (31.0 s): word 31.46s, event 31.00s (+0.46s)",
+    "'Medium' after urgency changes (about 50 s): word 50.92s, event 50.00s (+0.92s)",
+    "'Approving' after the Approve click: word 61.50s, event 60.72s (+0.78s)",
+    "'confirm' around the Confirm click: word 67.60s, event 68.55s (-0.95s)",
+    "'saved' after the failure appears (70.0 s): word 70.96s, event 70.00s (+0.96s)",
+    "'restore' around the outage switch-off: word 74.30s, event 74.16s (+0.14s)",
+    "'retry' after the Retry click: word 77.78s, event 77.31s (+0.47s)",
+    "'audit' after the Audit log opens: word 86.72s, event 84.94s (+1.78s)",
+    "'task' after the Mock CRM opens: word 94.58s, event 93.79s (+0.79s)"
+   ]
+  },
+  "final soundtrack intelligible (local Whisper small.en word error rate)": {
+   "passed": true,
+   "detail": {
+    "word_error_rate": 0.0088,
+    "words": 226,
+    "heard": "WorkflowPilot. AI-assisted request intake with a human approval gate. 18 fictional requests, a local AI, and a simulated CRM. To show failure handling, I put the simulated CRM into an outage, so it answers HTTP 503. Here's a customer asking for a quote on 25 laptops. The message mentions two different dates. This is genuine local inference. Qwen 2.5. Running on Ollama. Nothing is pre-recorded. The result passed schema validation, but it's only a suggestion. Each date is classified, and only a deadline can pre-fill the task due date. The model also lists what the customer hasn't told us. A reviewer corrects the AI. The deadline is more than three days away, so urgency becomes medium. They also add a follow-up action. Every correction is marked and audited. Approving first shows the exact payload the server will send. Nothing is sent until I confirm. I confirm while the CRM is still down. The approval is saved and nothing was created. Now I restore the CRM and retry. The retry reuses the same item appotancy key, so exactly one task is created, with the human-approved values. Every step is in the audit log, including the explicit confirmation and the exact approved payload. The task carries the reviewer's priority, due date and checklist. Real local AI and human approval. Only the CRM is simulated."
+   }
+  },
+  "SRT and VTT identical": {
+   "passed": true,
+   "detail": {
+    "cues": 31
+   }
+  },
+  "captions ordered, non-overlapping, at most 2 lines of 42 characters": {
+   "passed": true,
+   "detail": {
+    "longest_line": 42
+   }
+  },
+  "each cue is on screen for all of its spoken words": {
+   "passed": true,
+   "detail": "cue covers word timings"
+  },
+  "caption text is exactly the spoken script": {
+   "passed": true,
+   "detail": "word-for-word"
+  },
+  "technical terms spelled correctly": {
+   "passed": true,
+   "detail": [
+    "WorkflowPilot",
+    "AI-assisted",
+    "CRM",
+    "HTTP 503",
+    "Qwen 2.5",
+    "Ollama",
+    "schema validation",
+    "pre-fill",
+    "idempotency key",
+    "human-approved",
+    "audit log"
+   ]
+  },
+  "subtitled: captions drawn only in the band, present exactly while a cue is active": {
+   "passed": true,
+   "detail": {
+    "frames_checked": 34,
+    "band_height_px": 128
+   }
+  },
+  "no local user name, home path or e-mail in media metadata or captions": {
+   "passed": true,
+   "detail": "none found"
+  }
+ },
+ "all_passed": true
+}
